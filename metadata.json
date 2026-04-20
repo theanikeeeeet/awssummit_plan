@@ -1,0 +1,6 @@
+{
+  "name": "DayZero – Plan Your AWS Day in 10 Seconds 🚀",
+  "description": "Fast, QR-based event utility for AWS Summit attendees. Instantly generate a personalized session plan and add it to your calendar in one tap.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
